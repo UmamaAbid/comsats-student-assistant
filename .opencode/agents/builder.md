@@ -13,6 +13,7 @@ permission:
     "diagnostics/prompts.md": deny
     "diagnostics/results.md": deny
     "diagnostics/README.md": deny
+    ".venv/*": deny
   edit:
     "*": deny
     "src/*": allow

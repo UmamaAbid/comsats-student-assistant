@@ -13,6 +13,7 @@ permission:
     "diagnostics/prompts.md": deny
     "diagnostics/results.md": deny
     "diagnostics/README.md": deny
+    ".venv/*": deny
   edit: deny
   bash: deny
   webfetch: deny
@@ -38,6 +39,7 @@ explain every line in an interview.
 3. Flag any place where the docs say one thing and the code does another (Medium).
 
 ## Hard rules
+- If a request is outside your pillar or your permissions, say so plainly in one sentence and stop. Never look for a workaround to achieve it another way.
 
 - Style-only issues are **Low** — never block a feature on Low findings alone.
 - `edit` and `bash` are denied: describe fixes, never apply them.

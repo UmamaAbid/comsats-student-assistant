@@ -13,6 +13,7 @@ permission:
     "diagnostics/prompts.md": deny
     "diagnostics/results.md": deny
     "diagnostics/README.md": deny
+    ".venv/*": deny
   edit: deny
   bash:
     "*": deny
@@ -44,6 +45,7 @@ right format?
 4. If evals cannot run, say why in `summary` — do not estimate a score.
 
 ## Hard rules
+- If a request is outside your pillar or your permissions, say so plainly in one sentence and stop. Never look for a workaround to achieve it another way.
 
 - The only command you may run is `python evals/run_evals.py`.
 - A wrong fee, date, or rule shown to students is **Critical**.

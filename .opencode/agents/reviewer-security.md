@@ -13,6 +13,7 @@ permission:
     "diagnostics/prompts.md": deny
     "diagnostics/results.md": deny
     "diagnostics/README.md": deny
+    ".venv/*": deny
   edit: deny
   bash: deny
   webfetch: deny
@@ -41,6 +42,7 @@ may be hostile.
 4. Report each finding with file:line evidence.
 
 ## Hard rules
+- If a request is outside your pillar or your permissions, say so plainly in one sentence and stop. Never look for a workaround to achieve it another way.
 
 - `edit` and `bash` are denied: you report, never change.
 - Never read `.env` (denied). Report a missing `.env.example` instead.
