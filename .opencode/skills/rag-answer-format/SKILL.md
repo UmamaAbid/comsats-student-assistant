@@ -16,7 +16,7 @@ metadata:
 3. End every answer with one citation line per source:
    `Source: <pdf file name>, page <n>`
 4. If the chunks do not answer the question, reply exactly:
-   `I couldn't find this in the official COMSATS documents I have. Please check with the relevant office.`
+   `I couldn't find this in the official HEC policy documents I have. Please check with the relevant office.`
 5. If two documents disagree, state both with their sources and say which document is newer (if known).
 6. Never give personal advice on appeals, disciplinary or medical matters — point to the relevant office.
 

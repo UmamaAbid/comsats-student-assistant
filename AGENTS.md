@@ -5,8 +5,8 @@ file disagree, **this file wins** and the conflict is reported to the Architect.
 
 ## 1. Product
 
-An AI assistant that answers COMSATS students' questions (rules, deadlines, fees,
-grading) **only** from official university PDFs in `data/pdfs/`, and cites the
+An AI assistant that answers Pakistani university students' questions (rules, deadlines, fees,
+grading) **only** from official HEC policy PDFs in `data/pdfs/`, and cites the
 source PDF and page for every answer.
 
 - Stack: Python 3.11+, ChromaDB (vector store), Streamlit (UI), LLM via API.
