@@ -40,7 +40,7 @@ Each trigger is an observable condition, not a feeling.
 | ID | Trigger |
 |---|---|
 | E1 | A change would add/remove a dependency in `requirements.txt`, or change the LLM provider, vector store, or UI framework. |
-| E2 | A change needs a file outside `src/`, `evals/`, `tests/`, `diagnostics/` — e.g. `.env`, `data/`, `.opencode/`, `AGENTS.md`. |
+| E2 | A change needs a file outside `src/`, `evals/`, `tests/` — e.g. `.env`, `data/`, `.opencode/`, `AGENTS.md`. |
 | E3 | The feature request has two or more reasonable readings, or the PDFs do not contain the information needed. |
 | E4 | Two reviewers return conflicting fixes for the same file and line range. |
 | E5 | The same finding ID is still open after 2 fix loops. |

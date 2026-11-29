@@ -10,6 +10,8 @@ permission:
     "*.env": deny
     "*.env.*": deny
     "*.env.example": allow
+    "diagnostics/prompts.md": deny
+    "diagnostics/results.md": deny
   edit: deny
   bash:
     "*": deny

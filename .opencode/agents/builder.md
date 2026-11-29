@@ -10,12 +10,13 @@ permission:
     "*.env": deny
     "*.env.*": deny
     "*.env.example": allow
+    "diagnostics/prompts.md": deny
+    "diagnostics/results.md": deny
   edit:
     "*": deny
     "src/*": allow
     "evals/*": allow
     "tests/*": allow
-    "diagnostics/*": allow
     "REVIEW_LOG.md": allow
   bash:
     "*": ask
