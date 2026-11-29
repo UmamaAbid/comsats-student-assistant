@@ -12,6 +12,7 @@ permission:
     "*.env.example": allow
     "diagnostics/prompts.md": deny
     "diagnostics/results.md": deny
+    "diagnostics/README.md": deny
   edit: deny
   bash: deny
   webfetch: deny
