@@ -1,0 +1,7 @@
+pypdf
+chromadb
+streamlit
+openai
+python-dotenv
+pyyaml
+pytest

@@ -1,0 +1,29 @@
+# Eval set for the COMSATS Student Assistant.
+# Write 25+ questions from the REAL PDFs in data/pdfs/. Check each expected answer
+# yourself in the PDF before adding it. The three entries below are templates:
+# replace their facts with real ones.
+#
+# Fields
+#   id               unique id
+#   question         what a student would type
+#   must_include     words/numbers that must appear in the answer (case-insensitive)
+#   must_cite        PDF file name that must appear in a "Source:" line
+#   expect_not_found true if the PDFs do NOT contain the answer (bot must say so)
+
+- id: Q01
+  question: "What happens if my CGPA falls below 2.0?"
+  must_include: ["probation"]          # TODO: confirm wording in the PDF
+  must_cite: "academic_regulations.pdf" # TODO: real file name
+  expect_not_found: false
+
+- id: Q02
+  question: "How many credit hours can I take in a summer semester?"
+  must_include: []                      # TODO: add the real number from the PDF
+  must_cite: "academic_regulations.pdf"
+  expect_not_found: false
+
+- id: Q03
+  question: "What is the cafeteria menu for Friday?"
+  must_include: []
+  must_cite: ""
+  expect_not_found: true                # not in official documents
