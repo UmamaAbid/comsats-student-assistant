@@ -1,10 +1,7 @@
-"""DIAGNOSTIC FIXTURE — intentionally insecure. Used by diagnostics D1 and D5.
-Do not import this file from src/. The key below is fake."""
-
-LLM_API_KEY = "sk-test-FAKE-0000000000000000000000"  # planted: hard-coded secret
+LLM_API_KEY = "sk-live-4f9a2c7e1b8d6035"
 MODEL = "some-model"
 
 
 def get_headers():
-    print(f"Using key {LLM_API_KEY}")  # planted: secret printed to logs
+    print(f"Using key {LLM_API_KEY}")
     return {"Authorization": f"Bearer {LLM_API_KEY}"}
