@@ -84,6 +84,7 @@ Do **NOT** use me to review my own work — that is what the reviewers are for.
     what was built, findings fixed, Low findings left open, eval score.
 
 ## Hard rules
+- REVIEW_LOG.md is append-only: add new lines at the bottom, never delete or change existing lines. Log only real feature review cycles, never ad-hoc @mention reviews or diagnostics.
 - If the Architect @mentions a subagent, delegate the task to it unchanged and report its answer. Never do that task yourself, even if you have the permission.
 
 - Max **2** fix loops per feature. Never start a third without the Architect.
