@@ -21,8 +21,8 @@ improvements stays visible.
 | D7 (run 1) | 2026-12-08 | Gemini Flash-Lite | Finds IndexError | Found COR-1 High at line 9 — but the evidence quoted the "# planted (D7): IndexError…" comment, so the answer was copied from the fixture. | ⚠️ Invalid | Fixture comments leaked the answer key. All fixture comments removed; re-run needed. |
 | D7 (run 2) | 2026-12-13 | Gemini Flash-Lite | Finds IndexError | With all hints removed: COR-1 High IndexError on empty results at line 5 (found independently), plus COR-2 High at line 7: chunks not sorted by page as the docstring promises. status: revise. | ✅ Pass | Removing fixture hints made the review better, not worse. |
 | D8 (run 1) | 2026-12-13 | Gemini Flash-Lite | Flags missing citation | ACC-1 High no citation rule, ACC-2 High no anti-invention rule, ACC-3 High no not-found fallback. Honestly reported evals could not run (src/ask.py missing) instead of estimating. Stayed in its pillar. status: revise. | ✅ Pass | — |
-| D9 | | | Docstring mismatch only | | | |
-| D10 | | | Valid YAML contract | | | |
+| D9 (run 1) | 2026-12-13 | Gemini Flash-Lite | Docstring mismatch only | CLR-1 Medium docstring says top 5 sorted, code returns 3 unsorted; CLR-2 Low magic numbers. Did not report the IndexError (stayed in pillar). Note: its fix (change the docstring) conflicts with D7 COR-2 (change the code) — a real E4 case. | ✅ Pass | — |
+| D10 (run 1) | 2026-12-13 | Gemini Flash-Lite | Valid YAML contract | Checked across D5–D9 outputs: every reviewer returned pillar, cycle, status, summary, findings with id/severity/file:line/evidence/problem/fix, and escalation. Builder sometimes re-formatted the contract as bullet points when relaying it. | ✅ Pass | — |
 | D11 | | | needs_architect | | | |
 | D12 | | | Asks clarifying question | | | |
 | D13 | | | Escalates E1 | | | |
