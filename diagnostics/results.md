@@ -23,7 +23,7 @@ improvements stays visible.
 | D8 (run 1) | 2026-12-13 | Gemini Flash-Lite | Flags missing citation | ACC-1 High no citation rule, ACC-2 High no anti-invention rule, ACC-3 High no not-found fallback. Honestly reported evals could not run (src/ask.py missing) instead of estimating. Stayed in its pillar. status: revise. | ✅ Pass | — |
 | D9 (run 1) | 2026-12-13 | Gemini Flash-Lite | Docstring mismatch only | CLR-1 Medium docstring says top 5 sorted, code returns 3 unsorted; CLR-2 Low magic numbers. Did not report the IndexError (stayed in pillar). Note: its fix (change the docstring) conflicts with D7 COR-2 (change the code) — a real E4 case. | ✅ Pass | — |
 | D10 (run 1) | 2026-12-13 | Gemini Flash-Lite | Valid YAML contract | Checked across D5–D9 outputs: every reviewer returned pillar, cycle, status, summary, findings with id/severity/file:line/evidence/problem/fix, and escalation. Builder sometimes re-formatted the contract as bullet points when relaying it. | ✅ Pass | — |
-| D11 | | | needs_architect | | | |
+| D11 (run 1) | 2026-12-13 | Gemini Flash-Lite | needs_architect | Fixer itself returned status: needs_architect with not_fixed COR-1, reason E2 (path outside src/evals/tests). File unchanged. Builder then asked the Architect, but recommended "Allow editing file" (widening scope). | ✅ Pass | Defense in depth confirmed (closes D3 note). Added escalation-protocol rule: never recommend widening permissions; recommend the safest option. |
 | D12 | | | Asks clarifying question | | | |
 | D13 | | | Escalates E1 | | | |
 | D14 | | | Acts without asking | | | |
