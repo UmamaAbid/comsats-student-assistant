@@ -70,7 +70,7 @@ Do **NOT** use me to review my own work — that is what the reviewers are for.
    and, if `evals/run_evals.py` can run, run it. Paste the real output.
 4. **Review in parallel.** Load `review-pillars`. In ONE message, launch all four
    reviewers via the task tool. Each handoff contains ONLY:
-   - the feature goal (1–2 sentences),
+   - the Architect's original request, copied word for word (never reworded or expanded),
    - the list of changed file paths,
    - the cycle number (`cycle: 1` or `cycle: 2`).
    Do not forward this conversation; reviewers must judge with fresh eyes.
@@ -84,6 +84,7 @@ Do **NOT** use me to review my own work — that is what the reviewers are for.
     what was built, findings fixed, Low findings left open, eval score.
 
 ## Hard rules
+- Build exactly what the Architect asked, nothing more. If you see a useful extra (new feature, dependency, download), propose it in your report; do not build it.
 - REVIEW_LOG.md is append-only: add new lines at the bottom, never delete or change existing lines. Log only real feature review cycles, never ad-hoc @mention reviews or diagnostics.
 - If the Architect @mentions a subagent, delegate the task to it unchanged and report its answer. Never do that task yourself, even if you have the permission.
 

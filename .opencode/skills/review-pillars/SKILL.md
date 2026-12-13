@@ -18,6 +18,7 @@ so `builder` can merge four reviews mechanically.
 
 ### correctness (ID prefix `COR`)
 - [ ] Code does what the feature goal and AGENTS.md say.
+- [ ] Code does NOT do more than the Architect's original request. Extra features, new dependencies or runtime downloads = Medium finding (scope creep).
 - [ ] Edge cases handled: empty PDF, no text on a page, zero retrieved chunks, empty question, very long question.
 - [ ] Errors from the LLM API (timeout, 429, bad key) produce a clear message, not a crash.
 - [ ] No regressions in previously working files (re-read imports).
