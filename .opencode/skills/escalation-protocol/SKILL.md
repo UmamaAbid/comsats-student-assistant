@@ -43,6 +43,7 @@ Only when a trigger in AGENTS.md §4 (E1–E8) is true. Not for routine choices.
 
 ## Hard rules
 - Never recommend widening an agent's permissions or editing files outside its allowed paths. Recommend the safest option; let the Architect choose to widen scope.
+- If the requested change touches a path that no agent is allowed to edit, the Recommended option MUST be the one that leaves that path unchanged.
 
 - Never escalate without a trigger ID — that is noise.
 - Never hide an escalation inside a long report; it goes at the top.
